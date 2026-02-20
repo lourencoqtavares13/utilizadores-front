@@ -1,0 +1,100 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.pagina {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #1e1e2f;
+}
+
+.caixa {
+  width: 450px;
+  background: #2b2b45;
+  padding: 25px;
+  border-radius: 10px;
+  color: white;
+}
+
+h2, h3 {
+  text-align: center;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  box-sizing: border-box;
+}
+
+.botaoPrincipal {
+  width: 100%;
+  padding: 10px;
+  background: #6c6cff;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.botaoCancelar {
+  width: 100%;
+  margin-top: 8px;
+  padding: 8px;
+  background: transparent;
+  border: 1px solid white;
+  color: white;
+  cursor: pointer;
+}
+
+.lista {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.linha {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+.texto {
+  text-align: left;
+}
+
+.acoes {
+  display: flex;
+  gap: 8px;
+}
+
+.botaoEditar {
+  padding: 5px 10px;
+  border: 1px solid #6c6cff;
+  background: transparent;
+  color: #6c6cff;
+  cursor: pointer;
+}
+
+.botaoEditar:hover {
+  background: #6c6cff;
+  color: white;
+}
+
+.botaoApagar {
+  padding: 5px 10px;
+  border: 1px solid red;
+  background: transparent;
+  color: red;
+  cursor: pointer;
+}
+
+.botaoApagar:hover {
+  background: red;
+  color: white;
+}
